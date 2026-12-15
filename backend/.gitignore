@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.egg-info/
+
+# Database
+*.db
+
+# Model weights (too large for git)
+model/weights/bus_lstm_model.keras
+model/weights/scaler_X.save
+model/weights/scaler_y.save
+model/weights/X_*.npy
+model/weights/y_*.npy
+
+# Generated data
+dataset/bus_data.csv
+
+# IDE
+.vscode/
+.idea/

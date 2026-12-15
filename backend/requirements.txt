@@ -1,0 +1,9 @@
+Flask
+flask-cors
+flask-socketio
+torch
+pandas
+numpy
+scikit-learn
+matplotlib
+joblib

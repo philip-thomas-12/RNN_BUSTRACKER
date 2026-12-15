@@ -1,0 +1,7 @@
+seq_length: 10
+num_features: 6
+features: ['latitude', 'longitude', 'speed', 'traffic_index', 'weather_condition', 'delay_minutes']
+target: actual_time_to_next_stop
+train_samples: 3924
+test_samples: 981
+input_shape: [10, 6]
